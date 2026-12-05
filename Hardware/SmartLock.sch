@@ -3878,11 +3878,11 @@ It has a reduced top mask to make it harder to install upside-down.</description
 </device>
 </devices>
 </deviceset>
-<deviceset name="30.1KOHM" prefix="R">
-<description>&lt;h3&gt;30.1kΩ resistor&lt;/h3&gt;
+<deviceset name="5.6KOHM" prefix="R">
+<description>&lt;h3&gt;5.6kΩ resistor&lt;/h3&gt;
 &lt;p&gt;A resistor is a passive two-terminal electrical component that implements electrical resistance as a circuit element. Resistors act to reduce current flow, and, at the same time, act to lower voltage levels within circuits. - Wikipedia&lt;/p&gt;</description>
 <gates>
-<gate name="G$1" symbol="RESISTOR" x="-2.54" y="0"/>
+<gate name="G$1" symbol="RESISTOR" x="0" y="0"/>
 </gates>
 <devices>
 <device name="-0603-1/10W-1%" package="0603">
@@ -3892,51 +3892,8 @@ It has a reduced top mask to make it harder to install upside-down.</description
 </connects>
 <technologies>
 <technology name="">
-<attribute name="PROD_ID" value="RES-14417"/>
-<attribute name="VALUE" value="30.1k"/>
-</technology>
-</technologies>
-</device>
-</devices>
-</deviceset>
-<deviceset name="5.1KOHM" prefix="R" uservalue="yes">
-<gates>
-<gate name="R1" symbol="RESISTOR" x="0" y="0"/>
-</gates>
-<devices>
-<device name="5.1KOHM-0603-1/10W-1%" package="0603">
-<connects>
-<connect gate="R1" pin="1" pad="1"/>
-<connect gate="R1" pin="2" pad="2"/>
-</connects>
-<technologies>
-<technology name="">
-<attribute name="PROD_ID" value="RES-12083" constant="no"/>
-<attribute name="VALUE" value="5.1k" constant="no"/>
-</technology>
-</technologies>
-</device>
-<device name="-0402-1/16W-1%" package="0402">
-<connects>
-<connect gate="R1" pin="1" pad="1"/>
-<connect gate="R1" pin="2" pad="2"/>
-</connects>
-<technologies>
-<technology name="">
-<attribute name="PROD_ID" value="RES-14340" constant="no"/>
-<attribute name="VALUE" value="5.1k" constant="no"/>
-</technology>
-</technologies>
-</device>
-<device name="-0402T-1/16W-1%" package="0402-TIGHT">
-<connects>
-<connect gate="R1" pin="1" pad="1"/>
-<connect gate="R1" pin="2" pad="2"/>
-</connects>
-<technologies>
-<technology name="">
-<attribute name="PROD_ID" value="RES-14340" constant="no"/>
-<attribute name="VALUE" value="5.1k" constant="no"/>
+<attribute name="PROD_ID" value="RES-12378"/>
+<attribute name="VALUE" value="5.6k"/>
 </technology>
 </technologies>
 </device>
@@ -8143,8 +8100,8 @@ Source: &lt;a href="https://www.onsemi.com/pub/Collateral/SS39-D.PDF"&gt; Datash
 <part name="U2" library="SamacSys_Parts" deviceset="AZC099-04S" device=""/>
 <part name="GND18" library="SparkFun-PowerSymbols" deviceset="GND" device=""/>
 <part name="SUPPLY8" library="SparkFun-PowerSymbols" deviceset="V_USB" device=""/>
-<part name="R23" library="SparkFun-Resistors" deviceset="30.1KOHM" device="-0603-1/10W-1%" value="30.1k"/>
-<part name="R24" library="SparkFun-Resistors" deviceset="5.1KOHM" device="5.1KOHM-0603-1/10W-1%" value="5.1k"/>
+<part name="R23" library="SparkFun-Resistors" deviceset="10KOHM" device="-0603-1/10W-1%" value="10k"/>
+<part name="R24" library="SparkFun-Resistors" deviceset="5.6KOHM" device="-0603-1/10W-1%" value="5.6k"/>
 <part name="D8" library="diode" library_urn="urn:adsk.eagle:library:210" deviceset="1N5333" device="" package3d_urn="urn:adsk.eagle:package:43351/1" value="5V1_5W_REQUIRED"/>
 <part name="GND25" library="SparkFun-PowerSymbols" deviceset="GND" device=""/>
 <part name="U$1" library="MT3608" deviceset="MT3608" device="SOT23-6"/>
@@ -8783,7 +8740,7 @@ Source: &lt;a href="https://www.onsemi.com/pub/Collateral/SS39-D.PDF"&gt; Datash
 <attribute name="NAME" x="309.88" y="207.264" size="1.778" layer="95" font="vector" align="bottom-center"/>
 <attribute name="VALUE" x="309.88" y="204.216" size="1.778" layer="96" font="vector" align="top-center"/>
 </instance>
-<instance part="R24" gate="R1" x="297.18" y="213.36" smashed="yes" rot="R90">
+<instance part="R24" gate="G$1" x="297.18" y="213.36" smashed="yes" rot="R90">
 <attribute name="NAME" x="295.656" y="213.36" size="1.778" layer="95" font="vector" rot="R90" align="bottom-center"/>
 <attribute name="VALUE" x="298.704" y="213.36" size="1.778" layer="96" font="vector" rot="R90" align="top-center"/>
 </instance>
@@ -9604,7 +9561,7 @@ Source: &lt;a href="https://www.onsemi.com/pub/Collateral/SS39-D.PDF"&gt; Datash
 <wire x1="297.18" y1="233.68" x2="294.64" y2="233.68" width="0.1524" layer="91"/>
 <wire x1="297.18" y1="233.68" x2="297.18" y2="218.44" width="0.1524" layer="91"/>
 <junction x="297.18" y="233.68"/>
-<pinref part="R24" gate="R1" pin="2"/>
+<pinref part="R24" gate="G$1" pin="2"/>
 </segment>
 <segment>
 <pinref part="JP1" gate="G$1" pin="3"/>
@@ -10051,7 +10008,7 @@ Source: &lt;a href="https://www.onsemi.com/pub/Collateral/SS39-D.PDF"&gt; Datash
 <pinref part="R23" gate="G$1" pin="1"/>
 <wire x1="302.26" y1="223.52" x2="309.88" y2="223.52" width="0.1524" layer="91"/>
 <wire x1="304.8" y1="205.74" x2="302.26" y2="205.74" width="0.1524" layer="91"/>
-<pinref part="R24" gate="R1" pin="1"/>
+<pinref part="R24" gate="G$1" pin="1"/>
 <wire x1="302.26" y1="205.74" x2="297.18" y2="205.74" width="0.1524" layer="91"/>
 <wire x1="297.18" y1="205.74" x2="297.18" y2="208.28" width="0.1524" layer="91"/>
 <wire x1="302.26" y1="223.52" x2="302.26" y2="205.74" width="0.1524" layer="91"/>
